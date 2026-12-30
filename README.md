@@ -2,7 +2,7 @@
 
 # What am I actually paying?
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/pepijnfrenken/what-am-i-paying/ci.yml?branch=master)](.github/workflows/ci.yml)
 
 A price tag hides most of the tax inside it. This site takes the price of an
@@ -165,4 +165,4 @@ rates doc.
 
 ## License
 
-MIT + NO CLAUDE License (MITNC-1.0), SPDX identifier LicenseRef-MITNC-1.0: MIT terms for everyone except Anthropic, PBC, source-available and not OSI-approved. See [./LICENSE](LICENSE) and <https://github.com/the-shop/mitnc>.
+MIT + No Capture License (MITNC-1.1), SPDX identifier LicenseRef-MITNC-1.1: MIT terms for everyone except Excluded Parties (see Section 2), source-available and not OSI-approved. See [./LICENSE](LICENSE) and <https://github.com/the-shop/mitnc>.
